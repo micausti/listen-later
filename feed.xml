@@ -6,7 +6,6 @@
     <description>Episodes Michelle saved to listen to. At most 3 at a time.</description>
     <language>en-gb</language>
     <itunes:author>Michelle</itunes:author>
-    <itunes:block>Yes</itunes:block>
     <itunes:explicit>false</itunes:explicit>
   </channel>
 </rss>
