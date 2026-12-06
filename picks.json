@@ -26,5 +26,15 @@
     ],
     "url": "https://www.complexsystemspodcast.com/episodes/reading-the-anthropic-s-1-with-zvi-mowshowitz/",
     "addedAt": "2026-12-06T13:27:05.000Z"
+  },
+  {
+    "title": "Why banks pay you to use their credit cards",
+    "show": "Complex Systems with Patrick McKenzie",
+    "match": [
+      "banks pay you",
+      "credit card"
+    ],
+    "url": "https://www.complexsystemspodcast.com/episodes/why-banks-pay-you-to-use-their-credit-cards/",
+    "addedAt": "2026-12-06T13:29:14.000Z"
   }
 ]
