@@ -1,8 +1,10 @@
 """Build Michelle's Listen Later podcast feed from picks.json.
 
 Reads each show's public RSS feed directly, finds the saved episode by
-keywords, copies its audio enclosure exactly, and writes site/feed.xml
-(at most MAX_ITEMS episodes, oldest picks first) plus site/status.json.
+keywords or guid, copies its audio enclosure exactly, and writes site/feed.xml
+(the MAX_ITEMS most recent picks) plus site/status.json. Also writes
+site/new.json: recent episodes from the shows in favourites.json, for the
+weekly round-up.
 Standard library only, so it runs on a bare GitHub Actions runner.
 """
 import json
@@ -10,12 +12,17 @@ import pathlib
 import sys
 import urllib.parse
 import urllib.request
+import html
+import re
 import xml.etree.ElementTree as ET
-from email.utils import format_datetime
-from datetime import datetime
+from email.utils import format_datetime, parsedate_to_datetime
+from datetime import datetime, timedelta, timezone
 from xml.sax.saxutils import escape
 
-MAX_ITEMS = 3
+ITUNES = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
+
+MAX_ITEMS = 10
+NEW_DAYS = 8  # how far back the weekly round-up looks
 ROOT = pathlib.Path(__file__).parent
 UA = {"User-Agent": "listen-later-feed/1.0 (+https://micausti.github.io/listen-later/)"}
 
@@ -36,10 +43,16 @@ def lookup_feed(show):
     return None
 
 
-def match_episode(feed_xml, terms):
-    """Newest <item> whose title (or title+description) contains every term."""
+def item_guid(item):
+    enc = item.find("enclosure")
+    return (item.findtext("guid") or (enc.get("url") if enc is not None else "") or "").strip()
+
+
+def match_episode(feed_xml, terms, guid=None):
+    """The <item> with this guid, else the newest whose title (or
+    title+description) contains every term."""
     terms = [t.casefold() for t in terms if t.strip()]
-    if not terms:
+    if not terms and not guid:
         return None
     channel = ET.fromstring(feed_xml).find("channel")
     for item in channel.findall("item"):  # feeds list newest first
@@ -48,7 +61,11 @@ def match_episode(feed_xml, terms):
         enc = item.find("enclosure")
         if enc is None or not enc.get("url", "").startswith("https://"):
             continue
-        if all(t in title.casefold() for t in terms) or all(t in hay for t in terms):
+        if guid:
+            hit = item_guid(item) == guid
+        else:
+            hit = all(t in title.casefold() for t in terms) or all(t in hay for t in terms)
+        if hit:
             return {
                 "episodeTitle": title.strip(),
                 "audioUrl": enc.get("url"),
@@ -65,7 +82,7 @@ def render_feed(episodes):
         added = datetime.fromisoformat(e["addedAt"].replace("Z", "+00:00"))
         items.append(f"""    <item>
       <title>{escape(e['show'] + ': ' + e['episodeTitle'])}</title>
-      <description>{escape('Saved from your morning brief. ' + e.get('url', ''))}</description>
+      <description>{escape('Saved to Listen Later. ' + e.get('url', ''))}</description>
       <enclosure url="{escape(e['audioUrl'], {'"': '&quot;'})}" length="{escape(str(e['audioLength']))}" type="{escape(e['audioType'])}"/>
       <guid isPermaLink="false">{escape(e['guid'])}</guid>
       <pubDate>{format_datetime(added)}</pubDate>
@@ -87,7 +104,7 @@ def render_feed(episodes):
 
 def build(picks, shows, get=fetch, find_feed=lookup_feed):
     feeds, in_feed, waiting, unmatched = {}, [], [], []
-    for p in sorted(picks, key=lambda p: p["addedAt"]):
+    for p in sorted(picks, key=lambda p: p["addedAt"], reverse=True):  # newest picks win
         show = p.get("show", "")
         url = shows.get(show) or find_feed(show)
         if not url:
@@ -97,7 +114,7 @@ def build(picks, shows, get=fetch, find_feed=lookup_feed):
         try:
             if url not in feeds:
                 feeds[url] = get(url)
-            ep = match_episode(feeds[url], p.get("match", []))
+            ep = match_episode(feeds[url], p.get("match", []), p.get("guid"))
         except Exception as e:  # one bad feed shouldn't drop the others
             unmatched.append({**p, "reason": f"couldn't read feed: {e}"})
             continue
@@ -107,12 +124,64 @@ def build(picks, shows, get=fetch, find_feed=lookup_feed):
             in_feed.append({**p, **ep})
         else:
             waiting.append(p)
+    in_feed.reverse()  # oldest first in the file
     status = {
         "inFeed": [{"title": e["title"], "episodeTitle": e["episodeTitle"]} for e in in_feed],
         "waiting": [p["title"] for p in waiting],
         "unmatched": [{"title": p["title"], "reason": p["reason"]} for p in unmatched],
     }
     return render_feed(in_feed), status
+
+
+def clean(text, limit=280):
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text or ""))
+    text = " ".join(text.split())
+    return text if len(text) <= limit else text[: limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def recent_episodes(show, feed_xml, now, days=NEW_DAYS):
+    """Audio episodes of one show published in the last `days` days."""
+    out = []
+    for item in ET.fromstring(feed_xml).find("channel").findall("item"):
+        enc = item.find("enclosure")
+        if enc is None or not enc.get("url", "").startswith("https://"):
+            continue
+        try:
+            published = parsedate_to_datetime(item.findtext("pubDate") or "")
+        except (TypeError, ValueError):
+            continue
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=timezone.utc)
+        if published < now - timedelta(days=days):
+            continue
+        out.append({
+            "show": show,
+            "episodeTitle": (item.findtext("title") or "").strip(),
+            "guid": item_guid(item),
+            "published": published.astimezone(timezone.utc).isoformat(),
+            "duration": (item.findtext(ITUNES + "duration") or "").strip(),
+            "summary": clean(item.findtext(ITUNES + "summary") or item.findtext("description")),
+            "link": (item.findtext("link") or "").strip(),
+        })
+    return out
+
+
+def build_new(favourites, shows, picks, now=None, get=fetch, find_feed=lookup_feed):
+    """Recent episodes from favourite shows that haven't been picked yet."""
+    now = now or datetime.now(timezone.utc)
+    picked = {p.get("guid") for p in picks if p.get("guid")}
+    episodes, problems = [], []
+    for show in favourites:
+        try:
+            url = shows.get(show) or find_feed(show)
+            if not url:
+                problems.append({"show": show, "reason": "show's feed not found"})
+                continue
+            episodes += [e for e in recent_episodes(show, get(url), now) if e["guid"] not in picked]
+        except Exception as e:  # one bad feed shouldn't drop the others
+            problems.append({"show": show, "reason": f"couldn't read feed: {e}"})
+    episodes.sort(key=lambda e: e["published"], reverse=True)
+    return {"generatedAt": now.isoformat(), "days": NEW_DAYS, "episodes": episodes, "problems": problems}
 
 
 def main():
@@ -124,6 +193,9 @@ def main():
     out.mkdir(exist_ok=True)
     (out / "feed.xml").write_text(feed)
     (out / "status.json").write_text(json.dumps(status, indent=2) + "\n")
+    favourites = json.loads((ROOT / "favourites.json").read_text())
+    new = build_new(favourites, shows, picks)
+    (out / "new.json").write_text(json.dumps(new, indent=2, ensure_ascii=False) + "\n")
     (out / "index.html").write_text((ROOT / "index.html").read_text())
     (out / ".nojekyll").write_text("")
     print(json.dumps(status, indent=2))

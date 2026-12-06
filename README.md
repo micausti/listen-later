@@ -2,7 +2,13 @@
 
 Michelle's personal podcast feed: https://micausti.github.io/listen-later/feed.xml
 
-- `picks.json` — saved podcasts (written by Claude from the morning brief's Read later list). `match` lists keywords that must appear in the episode title, such as the guest's name.
-- `shows.json` — each show's public RSS feed. Unknown shows are looked up in Apple's podcast directory.
-- `build_feed.py` — reads the show feeds, matches each pick, and writes `feed.xml` (max 3 episodes, oldest picks first) and `status.json` (what's in the feed, waiting, or unmatched).
-- `.github/workflows/build.yml` — runs the tests and the build on every push and hourly, then publishes to GitHub Pages.
+Subscribe to it in Pocket Casts with auto-download and "add new episodes to Up Next" turned on, and every pick lands in Up Next, downloaded.
+
+- `picks.json`: saved episodes. A pick has either `guid` (the episode's exact guid, as the weekly round-up writes) or `match` (keywords that must appear in the episode title, such as the guest's name).
+- `shows.json`: each show's public RSS feed. Unknown shows are looked up in Apple's podcast directory.
+- `favourites.json`: shows the weekly round-up checks for new episodes.
+- `build_feed.py`: reads the show feeds and writes three files.
+  - `feed.xml`: the 10 most recent picks.
+  - `status.json`: what's in the feed, what has dropped off (`waiting`) and what's unmatched.
+  - `new.json`: episodes from the favourite shows published in the last 8 days and not picked yet. https://micausti.github.io/listen-later/new.json
+- `.github/workflows/build.yml`: runs the tests and the build on every push and hourly, then publishes to GitHub Pages.
