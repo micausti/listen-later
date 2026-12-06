@@ -1,4 +1,8 @@
 {
   "Latent Space": "https://latent.space/feeds/podcasts.xml",
-  "The Pragmatic Engineer": "https://api.substack.com/feed/podcast/458709.rss"
+  "The Pragmatic Engineer": "https://api.substack.com/feed/podcast/458709.rss",
+  "Complex Systems with Patrick McKenzie": "https://feeds.transistor.fm/complex-systems-with-patrick-mckenzie-patio11",
+  "Aspire with Emma Grede": "https://feeds.megaphone.fm/emma-grede",
+  "Payments on Fire": "https://glenbrook.libsyn.com/rss",
+  "Fintech Insider": "https://feeds.megaphone.fm/FS9665566819"
 }

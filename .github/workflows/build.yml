@@ -6,7 +6,7 @@ on:
     - cron: "17 * * * *"   # hourly, so episodes that reach a show's feed later get picked up
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write   # to publish new.json and status.json to the data branch
   pages: write
   id-token: write
 concurrency:
@@ -22,6 +22,19 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 -m unittest -v test_build_feed
       - run: python3 build_feed.py
+      - name: Publish data branch
+        # A single-commit branch holding new.json and status.json, so the
+        # weekly round-up can read them with git instead of fetching the site.
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          d="$RUNNER_TEMP/data"
+          mkdir -p "$d" && cp site/new.json site/status.json "$d"
+          cd "$d"
+          git init -q -b data
+          git add new.json status.json
+          git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Data from ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
