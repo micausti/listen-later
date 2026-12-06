@@ -12,4 +12,5 @@ Subscribe to it in Pocket Casts with auto-download and "add new episodes to Up N
   - `feed.xml`: the 10 most recent picks.
   - `status.json`: what's in the feed, what has dropped off (`waiting`) and what's unmatched.
   - `new.json`: episodes from the favourite shows published in the last 8 days and not picked yet. https://micausti.github.io/listen-later/new.json
+- `cover.jpg` / `cover.svg`: the feed's artwork (3000×3000), published at https://micausti.github.io/listen-later/cover.jpg.
 - `.github/workflows/build.yml`: runs the tests and the build on every push and hourly, publishes to GitHub Pages, and force-pushes `new.json` and `status.json` to the `data` branch (one commit, replaced each run) so the round-up can read them with git.

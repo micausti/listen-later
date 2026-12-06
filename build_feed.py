@@ -98,6 +98,12 @@ def render_feed(episodes):
     <description>Episodes Michelle saved to listen to. At most {MAX_ITEMS} at a time.</description>
     <language>en-gb</language>
     <itunes:author>Michelle</itunes:author>
+    <itunes:image href="https://micausti.github.io/listen-later/cover.jpg"/>
+    <image>
+      <url>https://micausti.github.io/listen-later/cover.jpg</url>
+      <title>Listen Later</title>
+      <link>https://micausti.github.io/listen-later/</link>
+    </image>
     <itunes:explicit>false</itunes:explicit>
 {chr(10).join(items)}
   </channel>
@@ -201,6 +207,7 @@ def main():
     (out / "new.json").write_text(json.dumps(new, indent=2, ensure_ascii=False) + "\n")
     (out / "index.html").write_text((ROOT / "index.html").read_text())
     (out / ".nojekyll").write_text("")
+    (out / "cover.jpg").write_bytes((ROOT / "cover.jpg").read_bytes())
     print(json.dumps(status, indent=2))
 
 
