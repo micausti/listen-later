@@ -7,6 +7,7 @@ Subscribe to it in Pocket Casts with auto-download and "add new episodes to Up N
 - `picks.json`: saved episodes. A pick has `guid` (the episode's exact guid, as the weekly round-up writes), `match` (keywords that must appear in the episode title, such as the guest's name), or both: `guid` is tried first.
 - `shows.json`: each show's public RSS feed. Unknown shows are looked up in Apple's podcast directory.
 - `favourites.json`: shows the weekly round-up checks for new episodes.
+- `listened.json`: the listening log. Each entry has `date` (when it was logged), `show`, `episodeTitle`, `guid`, `status` (`finished` or `skipped`) and an optional one-line `note` on what was learned.
 - `build_feed.py`: reads the show feeds and writes three files.
   - `feed.xml`: the 10 most recent picks.
   - `status.json`: what's in the feed, what has dropped off (`waiting`) and what's unmatched.
