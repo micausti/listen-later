@@ -36,6 +36,9 @@ class BuildTest(unittest.TestCase):
         feed, status = build([p], {"Show": "https://feed"}, get=lambda u: FEED, find_feed=lambda s: None)
         encs = ET.fromstring(feed.encode()).findall("channel/item/enclosure")
         self.assertEqual([e.get("url") for e in encs], ["https://cdn.example.com/old.mp3"])
+        p = {**pick("fallback", ["old episode"], "2026-12-01T00:00:00Z"), "guid": "garbled"}
+        feed, _ = build([p], {"Show": "https://feed"}, get=lambda u: FEED, find_feed=lambda s: None)
+        self.assertEqual(len(ET.fromstring(feed.encode()).findall("channel/item")), 1)
 
     def test_new_episodes(self):
         now = datetime(2026, 12, 6, 12, tzinfo=timezone.utc)

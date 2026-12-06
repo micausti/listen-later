@@ -4,7 +4,7 @@ Michelle's personal podcast feed: https://micausti.github.io/listen-later/feed.x
 
 Subscribe to it in Pocket Casts with auto-download and "add new episodes to Up Next" turned on, and every pick lands in Up Next, downloaded.
 
-- `picks.json`: saved episodes. A pick has either `guid` (the episode's exact guid, as the weekly round-up writes) or `match` (keywords that must appear in the episode title, such as the guest's name).
+- `picks.json`: saved episodes. A pick has `guid` (the episode's exact guid, as the weekly round-up writes), `match` (keywords that must appear in the episode title, such as the guest's name), or both: `guid` is tried first.
 - `shows.json`: each show's public RSS feed. Unknown shows are looked up in Apple's podcast directory.
 - `favourites.json`: shows the weekly round-up checks for new episodes.
 - `build_feed.py`: reads the show feeds and writes three files.

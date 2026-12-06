@@ -49,30 +49,33 @@ def item_guid(item):
 
 
 def match_episode(feed_xml, terms, guid=None):
-    """The <item> with this guid, else the newest whose title (or
-    title+description) contains every term."""
+    """The audio <item> with this guid; failing that, the newest whose title
+    (or title+description) contains every term."""
     terms = [t.casefold() for t in terms if t.strip()]
-    if not terms and not guid:
-        return None
-    channel = ET.fromstring(feed_xml).find("channel")
-    for item in channel.findall("item"):  # feeds list newest first
-        title = item.findtext("title") or ""
-        hay = (title + " " + (item.findtext("description") or "")).casefold()
+    items = []
+    for item in ET.fromstring(feed_xml).find("channel").findall("item"):  # newest first
         enc = item.find("enclosure")
-        if enc is None or not enc.get("url", "").startswith("https://"):
-            continue
-        if guid:
-            hit = item_guid(item) == guid
-        else:
-            hit = all(t in title.casefold() for t in terms) or all(t in hay for t in terms)
-        if hit:
-            return {
-                "episodeTitle": title.strip(),
-                "audioUrl": enc.get("url"),
-                "audioLength": enc.get("length", "0"),
-                "audioType": enc.get("type", "audio/mpeg"),
-                "guid": (item.findtext("guid") or enc.get("url")).strip(),
-            }
+        if enc is not None and enc.get("url", "").startswith("https://"):
+            items.append((item, enc))
+
+    def by_guid(item):
+        return bool(guid) and item_guid(item) == guid
+
+    def by_terms(item):
+        title = (item.findtext("title") or "").casefold()
+        hay = title + " " + (item.findtext("description") or "").casefold()
+        return bool(terms) and (all(t in title for t in terms) or all(t in hay for t in terms))
+
+    for test in (by_guid, by_terms):
+        for item, enc in items:
+            if test(item):
+                return {
+                    "episodeTitle": (item.findtext("title") or "").strip(),
+                    "audioUrl": enc.get("url"),
+                    "audioLength": enc.get("length", "0"),
+                    "audioType": enc.get("type", "audio/mpeg"),
+                    "guid": item_guid(item),
+                }
     return None
 
 
