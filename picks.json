@@ -36,5 +36,25 @@
     ],
     "url": "https://www.complexsystemspodcast.com/episodes/why-banks-pay-you-to-use-their-credit-cards/",
     "addedAt": "2026-12-06T13:29:14.000Z"
+  },
+  {
+    "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "show": "Latent Space",
+    "guid": "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
+    "match": [
+      "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify"
+    ],
+    "url": "https://latent.space/p/apify/",
+    "addedAt": "2026-12-11T09:29:18.465Z"
+  },
+  {
+    "title": "Students Are Resisting AI. (This Matters.)",
+    "show": "The Cal Newport Show",
+    "guid": "3fb60de6-f3fc-11f1-b774-b3b4a07e056c",
+    "match": [
+      "Students Are Resisting AI. (This Matters.)"
+    ],
+    "url": "",
+    "addedAt": "2026-12-11T09:29:18.465Z"
   }
 ]
