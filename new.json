@@ -1,0 +1,111 @@
+{
+  "generatedAt": "2026-12-12T14:54:09.696151+00:00",
+  "days": 8,
+  "episodes": [
+    {
+      "show": "Articles of Interest",
+      "episodeTitle": "The Philosophy Club: Garve",
+      "guid": "prx_187_201bb67f-5956-4c90-8737-62a83d5138ae_1",
+      "published": "2026-12-11T18:30:00+00:00",
+      "duration": "45:46",
+      "summary": "This installation of the fashion club is the last of 2026 and the last that will be available without a paywall (so I made a hearty chunk of it before the cutoff). It’s a fitting end to the year, because in many ways, it’s a summation of many of the themes Derek Guy and I have…",
+      "link": "https://play.prx.org/listen?ge=prx_187_201bb67f-5956-4c90-8737-62a83d5138ae_1&uf=https%3A%2F%2Ffeed.articlesofinterest.club%2F"
+    },
+    {
+      "show": "Complex Systems with Patrick McKenzie",
+      "episodeTitle": "Evil Inc. automates its back office",
+      "guid": "4bd30abf-47ea-4ffd-bd7b-f535d8832410",
+      "published": "2026-12-11T10:00:00+00:00",
+      "duration": "1952",
+      "summary": "Patrick McKenzie (patio11) reads his 2021 Bits About Money essay \"The fraud supply chain,\" which argues that payments fraud is a specialized industry, with its own vendors, marketplaces, and division of labor. He covers how carders steal card numbers and other payment…",
+      "link": "https://www.complexsystemspodcast.com/evil-inc-automates-its-back-office/"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "guid": "urn:latent-space:post:pod_ep_01a26192-840d-7894-b643-ea17fb4598a3",
+      "published": "2026-12-10T21:51:50+00:00",
+      "duration": "00:36:24",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "link": "https://latent.space/p/lovable/"
+    },
+    {
+      "show": "Fintech Insider",
+      "episodeTitle": "1123. Insights: From plumbing to growth engine - is the payments industry up for the challenge?",
+      "guid": "3fd997da-f3e2-11f1-9e30-6f298d77b65b",
+      "published": "2026-12-10T07:00:00+00:00",
+      "duration": "2687",
+      "summary": "About this episode: Payments have finally earned their seat at the boardroom table. But can the industry deliver on its promise of driving business growth? According to Nuvei's latest Growing Pays: 2027 Payments Outlook report, nine in ten businesses surveyed expect to increase…",
+      "link": ""
+    },
+    {
+      "show": "Aspire with Emma Grede",
+      "episodeTitle": "What If AI Gave You Your Time Back Every Week?",
+      "guid": "cd19288a-89c7-11f0-b601-bb361dc6173e",
+      "published": "2026-12-08T08:01:00+00:00",
+      "duration": "2913",
+      "summary": "AI is part of how Emma runs her businesses and organizes her life. She’s spent the last few years trying different tools, figuring out what’s useful, and finding new ways to put them to work. In this solo episode, she’s answering your questions and sharing what she’s…",
+      "link": ""
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "guid": "urn:latent-space:post:pod_ep_01a252aa-c85c-708e-b8aa-620c9f56ea67",
+      "published": "2026-12-07T22:44:03+00:00",
+      "duration": "01:30:33",
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "link": "https://latent.space/p/multiply/"
+    },
+    {
+      "show": "The Cal Newport Show",
+      "episodeTitle": "The Lost Art of Brainstorming on Paper",
+      "guid": "4429b5fe-f013-11f1-9fb6-635f72570768",
+      "published": "2026-12-07T11:00:00+00:00",
+      "duration": "4026",
+      "summary": "When was the last time you brainstormed about something important using paper and pencil? This used to be a ubiquitous activity, but now more and more people outsource such conversations to LLM-powered chatbots. In this episode, Cal explains why this is a problem, arguing that…",
+      "link": ""
+    },
+    {
+      "show": "Fintech Insider",
+      "episodeTitle": "1122. News: Revolut reveals a €400k banking blind spot, ClearScore brings credit broking to AI, and Ziina raises $52m",
+      "guid": "0d05234c-eff5-11f1-87af-5b1ee8a985f9",
+      "published": "2026-12-07T07:00:00+00:00",
+      "duration": "2754",
+      "summary": "About this episode: Host Benjamin Ensor, Director of Research and Strategy, 11:FS - is joined by some great guests to discuss the biggest stories from the world of financial services over the past week. This week's guests: Mark Reid, Chief Architect at ClearScore Victor Mascha,…",
+      "link": ""
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "guid": "urn:latent-space:post:pod_ep_01a248d3-1efc-74ce-a997-6bbad7e2a971",
+      "published": "2026-12-06T05:37:01+00:00",
+      "duration": "01:29:31",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "guid": "urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
+      "published": "2026-12-04T19:48:56+00:00",
+      "duration": "01:15:07",
+      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "guid": "urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55",
+      "published": "2026-12-04T18:24:42+00:00",
+      "duration": "02:03:43",
+      "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/"
+    }
+  ],
+  "problems": [
+    {
+      "show": "The Pragmatic Engineer",
+      "reason": "couldn't read feed: HTTP Error 403: Forbidden"
+    }
+  ]
+}

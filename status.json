@@ -1,0 +1,31 @@
+{
+  "inFeed": [
+    {
+      "title": "Where coding agents fell short",
+      "episodeTitle": "The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI"
+    },
+    {
+      "title": "Reading the Anthropic S-1, with Zvi Mowshowitz",
+      "episodeTitle": "Reading the Anthropic S-1, with Zvi Mowshowitz"
+    },
+    {
+      "title": "Why banks pay you to use their credit cards",
+      "episodeTitle": "Why banks pay you to use their credit cards"
+    },
+    {
+      "title": "Students Are Resisting AI. (This Matters.)",
+      "episodeTitle": "Students Are Resisting AI. (This Matters.)"
+    },
+    {
+      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+      "episodeTitle": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify"
+    }
+  ],
+  "waiting": [],
+  "unmatched": [
+    {
+      "title": "How Anthropic builds software in 2026",
+      "reason": "couldn't read feed: HTTP Error 403: Forbidden"
+    }
+  ]
+}
