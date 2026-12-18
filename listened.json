@@ -6,5 +6,29 @@
     "status": "finished",
     "note": "",
     "date": "2026-12-11"
+  },
+  {
+    "show": "Latent Space",
+    "episodeTitle": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "guid": "urn:latent-space:post:pod_ep_01a2562a-96b4-76ce-93df-64ceb905e2a6",
+    "status": "finished",
+    "note": "",
+    "date": "2026-12-18"
+  },
+  {
+    "show": "The Cal Newport Show",
+    "episodeTitle": "Students Are Resisting AI. (This Matters.)",
+    "guid": "3fb60de6-f3fc-11f1-b774-b3b4a07e056c",
+    "status": "skipped",
+    "note": "",
+    "date": "2026-12-18"
+  },
+  {
+    "show": "Complex Systems with Patrick McKenzie",
+    "episodeTitle": "Reading the Anthropic S-1, with Zvi Mowshowitz",
+    "guid": "",
+    "status": "finished",
+    "note": "",
+    "date": "2026-12-18"
   }
 ]

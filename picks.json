@@ -48,13 +48,23 @@
     "addedAt": "2026-12-11T09:29:18.465Z"
   },
   {
-    "title": "Students Are Resisting AI. (This Matters.)",
-    "show": "The Cal Newport Show",
-    "guid": "3fb60de6-f3fc-11f1-b774-b3b4a07e056c",
+    "title": "Was I Wrong About Unpaid Internships?",
+    "show": "Aspire with Emma Grede",
+    "guid": "vHQZL4ImnkWERN118rJ4C1o7mrtsQHl5",
     "match": [
-      "Students Are Resisting AI. (This Matters.)"
+      "Was I Wrong About Unpaid Internships?"
     ],
     "url": "",
-    "addedAt": "2026-12-11T09:29:18.465Z"
+    "addedAt": "2026-12-18T20:41:39.662Z"
+  },
+  {
+    "title": "Evil Inc. automates its back office",
+    "show": "Complex Systems with Patrick McKenzie",
+    "guid": "4bd30abf-47ea-4ffd-bd7b-f535d8832410",
+    "match": [
+      "Evil Inc. automates its back office"
+    ],
+    "url": "https://www.complexsystemspodcast.com/evil-inc-automates-its-back-office/",
+    "addedAt": "2026-12-18T20:41:39.662Z"
   }
 ]
