@@ -1,0 +1,102 @@
+{
+  "generatedAt": "2026-12-19T13:21:04.184108+00:00",
+  "days": 8,
+  "episodes": [
+    {
+      "show": "Latent Space",
+      "episodeTitle": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "guid": "urn:latent-space:post:pod_ep_01a2890c-6139-769b-b5ce-acb296a5332c",
+      "published": "2026-12-18T15:00:00+00:00",
+      "duration": "00:55:43",
+      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "link": "https://latent.space/p/atlassian/"
+    },
+    {
+      "show": "Complex Systems with Patrick McKenzie",
+      "episodeTitle": "The microeconomics of Main Street",
+      "guid": "2b027410-a8d8-43c8-92f9-0b257a080a26",
+      "published": "2026-12-18T09:45:00+00:00",
+      "duration": "4161",
+      "summary": "In this episode, Patrick McKenzie (patio11) builds indicative P&Ls for three businesses found on nearly every American main street: the barbershop, the massage studio, and the coffee shop. A six-chair barbershop turns out to have five customers, the barbers who rent its chairs,…",
+      "link": "https://www.complexsystemspodcast.com/the-microeconomics-of-main-street/"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "guid": "urn:latent-space:post:pod_ep_01a2835b-59cc-7dc2-a1a2-5f6ea259a626",
+      "published": "2026-12-17T14:07:52+00:00",
+      "duration": "01:19:50",
+      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+      "link": "https://latent.space/p/langchain-agents/"
+    },
+    {
+      "show": "Fintech Insider",
+      "episodeTitle": "1125. Insights: The stories that shaped fintech in 2026",
+      "guid": "1381c8ce-f969-11f1-b26d-af9d69032276",
+      "published": "2026-12-17T07:00:00+00:00",
+      "duration": "2633",
+      "summary": "About this episode: In our final Fintech Insider Insights episode of the year, we're opening up our very own Fintech Yearbook to celebrate the stories, companies and moments that defined the past twelve months. Host Kate Moody is joined by our newest Fintech Insider co-host,…",
+      "link": ""
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "guid": "urn:latent-space:post:pod_ep_01a281bc-e138-73a1-b0ea-caac4bda0caf",
+      "published": "2026-12-17T02:22:56+00:00",
+      "duration": "01:55:51",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "link": "https://latent.space/p/dyno/"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "guid": "urn:latent-space:post:pod_ep_01a27bac-5d03-7344-8dac-17249e984ae7",
+      "published": "2026-12-15T21:51:03+00:00",
+      "duration": "00:56:35",
+      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "link": "https://latent.space/p/harbor/"
+    },
+    {
+      "show": "Aspire with Emma Grede",
+      "episodeTitle": "Regina King on a Life Bigger Than the Work",
+      "guid": "cd3c5594-89c7-11f0-b601-837b7d91b7e3",
+      "published": "2026-12-15T08:01:00+00:00",
+      "duration": "4233",
+      "summary": "Regina King became a household name before adulthood and has spent the last four decades gracing our screens in some of the most iconic films and television shows, including Boyz n the Hood, Jerry Maguire, Ray, and Watchmen. She next stars in Children of Blood and Bone, in…",
+      "link": ""
+    },
+    {
+      "show": "The Cal Newport Show",
+      "episodeTitle": "You Are Not a Gadget",
+      "guid": "a0862bd8-f717-11f1-a595-8f2d25bc97d9",
+      "published": "2026-12-14T11:00:00+00:00",
+      "duration": "3923",
+      "summary": "Fifteen years ago the computer scientist and techno-philosopher Jaron Lanier published an eccentric manifesto titled “You Are Not a Gadget.” In it, Lanier laid out a description of what was happening in the world of digital technology that has proven surprisingly prescient. In…",
+      "link": ""
+    },
+    {
+      "show": "Fintech Insider",
+      "episodeTitle": "1124. News: Wise expands in Canada, HSBC prioritises cybersecurity, and Lightyear brings AI agents to investing",
+      "guid": "d1088888-f57c-11f1-ae9e-4b3b928bd49e",
+      "published": "2026-12-14T07:00:00+00:00",
+      "duration": "3056",
+      "summary": "About this episode: Host Benjamin Ensor, Director of Research and Strategy, 11:FS - is joined by some great guests to discuss the biggest stories from the world of financial services over the past week. This week's guests: Raimond Lume, Lead AI Engineer at Lightyear Jonathan…",
+      "link": ""
+    },
+    {
+      "show": "Articles of Interest",
+      "episodeTitle": "The Philosophy Club: Garve",
+      "guid": "prx_187_201bb67f-5956-4c90-8737-62a83d5138ae_1",
+      "published": "2026-12-11T18:30:00+00:00",
+      "duration": "45:46",
+      "summary": "This installation of the fashion club is the last of 2026 and the last that will be available without a paywall (so I made a hearty chunk of it before the cutoff). It’s a fitting end to the year, because in many ways, it’s a summation of many of the themes Derek Guy and I have…",
+      "link": "https://play.prx.org/listen?ge=prx_187_201bb67f-5956-4c90-8737-62a83d5138ae_1&uf=https%3A%2F%2Ffeed.articlesofinterest.club%2F"
+    }
+  ],
+  "problems": [
+    {
+      "show": "The Pragmatic Engineer",
+      "reason": "couldn't read feed: HTTP Error 403: Forbidden"
+    }
+  ]
+}
