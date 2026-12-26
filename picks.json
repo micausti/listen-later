@@ -66,5 +66,35 @@
     ],
     "url": "https://www.complexsystemspodcast.com/evil-inc-automates-its-back-office/",
     "addedAt": "2026-12-18T20:41:39.662Z"
+  },
+  {
+    "title": "The microeconomics of Main Street",
+    "show": "Complex Systems with Patrick McKenzie",
+    "guid": "2b027410-a8d8-43c8-92f9-0b257a080a26",
+    "match": [
+      "The microeconomics of Main Street"
+    ],
+    "url": "https://www.complexsystemspodcast.com/the-microeconomics-of-main-street/",
+    "addedAt": "2026-12-26T20:03:10.408Z"
+  },
+  {
+    "title": "1125. Insights: The stories that shaped fintech in 2026",
+    "show": "Fintech Insider",
+    "guid": "1381c8ce-f969-11f1-b26d-af9d69032276",
+    "match": [
+      "1125. Insights: The stories that shaped fintech in 2026"
+    ],
+    "url": "",
+    "addedAt": "2026-12-26T20:03:10.408Z"
+  },
+  {
+    "title": "1126. News: Monzo hits $9.4bn valuation, ClearBank makes its US move, and Nubank opens its doors to AI agents",
+    "show": "Fintech Insider",
+    "guid": "c65df51a-face-11f1-b133-df041c03bb99",
+    "match": [
+      "1126. News: Monzo hits $9.4bn valuation, ClearBank makes its US move, and Nubank opens its doors to AI agents"
+    ],
+    "url": "",
+    "addedAt": "2026-12-26T20:03:10.408Z"
   }
 ]
