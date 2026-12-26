@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-12-26T20:03:35.584815+00:00",
+  "days": 8,
+  "episodes": [
+    {
+      "show": "Articles of Interest",
+      "episodeTitle": "The Antwerp Six",
+      "guid": "prx_187_034b5236-dde1-4e0d-9510-be652a82b971",
+      "published": "2026-12-25T07:00:00+00:00",
+      "duration": "31:05",
+      "summary": "The book(!) I have written and narrated, The Antwerp Six, comes out January 26, 2027 Pre-order here . But in the meantime, here is a tiny preview.",
+      "link": "https://play.prx.org/listen?ge=prx_187_034b5236-dde1-4e0d-9510-be652a82b971&uf=https%3A%2F%2Ffeed.articlesofinterest.club%2F"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "guid": "urn:latent-space:post:pod_ep_01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89",
+      "published": "2026-12-24T19:22:22+00:00",
+      "duration": "01:24:52",
+      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "link": "https://latent.space/p/greptile/"
+    },
+    {
+      "show": "Aspire with Emma Grede",
+      "episodeTitle": "Nick Cannon on Money, Ego, and Raising 12 Kids",
+      "guid": "cd5ef608-89c7-11f0-b601-9f0b32721d8c",
+      "published": "2026-12-22T08:01:00+00:00",
+      "duration": "4723",
+      "summary": "Nick Cannon began his career in entertainment as a teenager and has spent the last three decades turning comedy into businesses. At 24, he launched MTV's Wild 'N Out, which gave comedians like Pete Davidson an early television platform and has since expanded into a live…",
+      "link": ""
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "guid": "urn:latent-space:post:pod_ep_01a298e4-0569-7131-9ab3-9186861ac98a",
+      "published": "2026-12-21T16:00:00+00:00",
+      "duration": "01:08:40",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "link": "https://latent.space/p/yc-ai/"
+    },
+    {
+      "show": "The Cal Newport Show",
+      "episodeTitle": "On Warren Buffet and Deep Work",
+      "guid": "626bf1e6-fa70-11f1-b599-ef08919716fd",
+      "published": "2026-12-21T11:00:00+00:00",
+      "duration": "5081",
+      "summary": "On Warren Buffet and Deep Work The famed investor Warren Buffet recently died at the age of 96. Buffet is often put forward as an exemplar deep work, in that he lived a purposeful simplified and humble life, allowing him to focus intensely on doing one thing very well. But as…",
+      "link": ""
+    }
+  ],
+  "problems": [
+    {
+      "show": "The Pragmatic Engineer",
+      "reason": "couldn't read feed: HTTP Error 403: Forbidden"
+    }
+  ]
+}
