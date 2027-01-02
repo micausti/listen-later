@@ -1,0 +1,70 @@
+{
+  "generatedAt": "2027-01-02T20:50:09.633222+00:00",
+  "days": 8,
+  "episodes": [
+    {
+      "show": "Latent Space",
+      "episodeTitle": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "guid": "urn:latent-space:post:pod_ep_01a2ce05-ad66-75b9-b1f7-30f7b7935193",
+      "published": "2026-12-31T21:37:40+00:00",
+      "duration": "00:55:51",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "link": "https://latent.space/p/2026-recap/"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "guid": "urn:latent-space:post:post_79227297-35fe-49ad-b0bc-d6cc34b3744a",
+      "published": "2026-12-30T22:45:31+00:00",
+      "duration": "01:26:42",
+      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    },
+    {
+      "show": "The Pragmatic Engineer",
+      "episodeTitle": "Creating your own luck in the tech industry with swyx",
+      "guid": "substack:post:230637830",
+      "published": "2026-12-30T16:11:37+00:00",
+      "duration": "5550",
+      "summary": "Brought to You By: • turbopuffer – a vector and full-text search engine built on object storage. It’s fast, cheap, and extremely scalable. • Antithesis – verify your system’s correctness without human review or traditional integration tests – and avoid bugs or outages. • Entire…",
+      "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech"
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "guid": "urn:latent-space:post:pod_ep_01a2c1c0-c9e7-7c18-9c91-2cc637efba91",
+      "published": "2026-12-29T21:57:06+00:00",
+      "duration": "01:16:16",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "link": "https://latent.space/p/dailygram/"
+    },
+    {
+      "show": "Aspire with Emma Grede",
+      "episodeTitle": "What Happens When Everyone Has an Opinion About You? Danielle Bernstein on Public Scrutiny and Relaunching WeWoreWhat",
+      "guid": "b5f4ffc2-dd27-11f0-bfac-7f873ed6b51d",
+      "published": "2026-12-29T08:01:00+00:00",
+      "duration": "2610",
+      "summary": "One of the original fashion influencers, Danielle Bernstein turned a street-style blog into a multimillion-dollar business. Now, 15 years later, the founder of WeWoreWhat has bought back her company and is rethinking how she leads, operates, and grows her brand.In this…",
+      "link": ""
+    },
+    {
+      "show": "The Cal Newport Show",
+      "episodeTitle": "A Serious Argument Against AI Doom",
+      "guid": "f3f82ad4-feef-11f1-b7e8-57712a854c39",
+      "published": "2026-12-28T11:00:00+00:00",
+      "duration": "5045",
+      "summary": "Predictions of AI doom seem to be everywhere at that moment. But when we look closer at these arguments, do they hold up? To explore this question, Cal talks to David Thorstad, a philosophy professor at Vanderbilt University who worked alongside some of the biggest thinkers in…",
+      "link": ""
+    },
+    {
+      "show": "Latent Space",
+      "episodeTitle": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "guid": "urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a",
+      "published": "2026-12-26T23:44:20+00:00",
+      "duration": "01:21:58",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "link": "https://latent.space/p/goodfire-2/"
+    }
+  ],
+  "problems": []
+}
